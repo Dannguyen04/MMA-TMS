@@ -74,7 +74,7 @@ Nếu Khang không làm frontend, nhóm không còn ai chuyên web trong khi ph�
 - [ ] Chốt vai trò của Khang.
 - [ ] Hỏi giảng viên dự định mời hướng dẫn (hoặc bộ môn) về việc phát triển tiếp sản phẩm của WDP301.
 - [ ] Điền lớp, thời gian, họ tên đầy đủ, mã sinh viên, số điện thoại, email của 4 người, chọn nhóm trưởng.
-- [ ] Chép nội dung [CAPSTONE-REGISTER-DRAFT.md](./CAPSTONE-REGISTER-DRAFT.md) vào file mẫu `.docx` của khoa.
+- [x] Chép nội dung vào file mẫu của khoa: `docs/capstone/Capstone-Register-draft.docx` trên máy Dan. Repo bỏ qua file `.docx` (`.gitignore`), nên file không có trên git; gửi cho nhóm qua kênh khác. Các ô tô vàng là chỗ còn phải điền; ô lớp, mã sinh viên, điện thoại, email và giảng viên để trống. Sửa nội dung thì sửa cả bản `.md` để hai bản khớp nhau.
 - [ ] Sau buổi gặp giảng viên: ghi các thay đổi phạm vi vào bảng "Đã chốt" ở trên.
 
 ## Câu hỏi cho giảng viên hướng dẫn
